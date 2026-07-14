@@ -1,0 +1,114 @@
+<!doctype html>
+<html land="en">
+<head> 
+    <meta charset="UTF-8">
+    <title>Projects, Thomas's Portfolio</title>
+    <link rel="homepage" href="index.html">
+    <style>
+        project-card {
+            display: block;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Thomas's Portfolio</h1>
+
+        <nav> 
+            <a href="index.html">Homepage</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html">Contact</a>
+            <a href="experiments.html">Experiments</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Projects</h2>
+
+            <p>
+                These projects helped me practice my programing, testing, 
+                and debugging skills.
+            </p>
+
+            <project-card>
+            <article>
+                <h3>
+                    Project
+                </h3>
+
+                <p>
+                    This is a stand in, I do not have a project to link here.
+                </p>
+
+                <a href="github.com">Github repo, if I had one</a>
+
+                <progress value="0" max="100"></progress>
+            </article>
+            </project-card>
+        </section>
+
+        <section>
+            <h2>Project Graphic</h2>
+
+            <svg
+                width="300"
+                height="140"
+                role="img"
+                aria-labelledby="graphic-title graphic-description">
+
+                <title id="graphic-title">
+                    Projects graphic
+                </title>
+
+                <desc id="graphic-description">
+                    A rectangle containing two circles and the word Projects.
+                </desc>
+
+                <rect
+                    x="5"
+                    y="5"
+                    width="290"
+                    height="130"
+                    fill="none"
+                    stroke="black">
+                </rect>
+
+                <circle
+                    cx="65"
+                    cy="70"
+                    r="35"
+                    fill="lightgray"
+                    stroke="black">
+                </circle>
+
+                <circle
+                    cx="235"
+                    cy="70"
+                    r="35"
+                    fill="white"
+                    stroke="black">
+                </circle>
+
+                <text x="120" y="75">
+                    Projects
+                </text>
+            </svg>
+        </section>
+
+        <dialog open>
+            <p>
+                Additional projects will be added as they are completed.
+            </p>
+        </dialog>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Thomas Zeng</p>
+    </footer>
+</body>
+</html>
